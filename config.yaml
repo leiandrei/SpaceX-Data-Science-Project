@@ -1,0 +1,28 @@
+data:
+  database_path: "data/data.db"
+  
+  raw_api_data_1: "data/spacex-data-pt1.csv"
+  raw_api_data_2: "data/spacex-data-pt2.csv"
+  raw_webscraped_data: "data/spacex-webscraped.csv"
+  
+  clean_webscraped_data: "data/spacex-webscraped-clean.csv"
+  features_dataset: "data/features_dataset.csv"
+  target_dataset: "data/spacex-data-pt2.csv"
+
+extraction:
+  spacex_api_url: "https://api.spacexdata.com/v4/launches"
+  wiki_scraping_url: "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+
+modeling:
+  target_variable: "class"
+  test_size: 0.2
+  random_state: 42
+
+tuning_parameters:
+  model: "SVC"
+  C: 1000.0
+  gamma: 0.03162277660168379
+  kernel: "sigmoid"
+  probability: True
+
+  
